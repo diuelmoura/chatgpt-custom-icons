@@ -1,0 +1,25 @@
+# Personal study materials
+/local-notes/
+
+# Dependencies
+node_modules/
+
+# Build output
+/dist/
+/coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Chrome extension packages
+*.crx
+*.pem
