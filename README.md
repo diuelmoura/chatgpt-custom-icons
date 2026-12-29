@@ -1,36 +1,50 @@
-# ChatGPT Custom Icons
+
+# IconMyChat
 
 [Português](README.pt-BR.md)
 
-A Chrome extension designed to personalize ChatGPT conversation icons and improve sidebar organization.
+A Chrome extension designed to personalize conversation icons in ChatGPT and improve sidebar organization.
 
 ## Motivation
 
 Identifying conversations in ChatGPT can become difficult as the conversation history grows.
 
-This project aims to improve navigation through customizable conversation icons.
+IconMyChat aims to improve navigation through customizable conversation icons.
+
+## Development Strategy
+
+The project follows a local-first and incremental development approach.
+
+The initial goal is to deliver a functional extension for personal use before expanding its features and preparing for public distribution.
 
 ## Planned Features
 
 - Automatic icon matching based on conversation titles.
-- Predefined icon catalog.
+- Exact and partial title matching.
+- Hybrid icon catalog.
 - Manual icon customization.
-- Custom image support.
+- Custom image upload.
+- Image cropping and resizing.
+- Personal icon library.
+- Configurable emoji handling.
 - Light and dark theme support.
 - Local preference storage.
+- Backup and restore.
 
 ## Technologies
 
-- JavaScript
+- JavaScript (Vanilla JS)
 - HTML
 - CSS
 - Chrome Extensions API
 - Manifest V3
+- DOM API
+- Canvas API
 - Git and GitHub
 
 ## Project Status
 
-Under development — Build in Public.
+Under development — Local First and Build in Public.
 
 ## Author
 

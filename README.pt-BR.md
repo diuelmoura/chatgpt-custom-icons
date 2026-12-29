@@ -1,4 +1,5 @@
-# ChatGPT Custom Icons
+
+# IconMyChat
 
 [English](README.md)
 
@@ -8,29 +9,42 @@ Uma extensão do Chrome desenvolvida para personalizar os ícones das conversas 
 
 Identificar conversas no ChatGPT pode se tornar difícil à medida que o histórico de conversas cresce.
 
-Este projeto busca melhorar a navegação por meio de ícones personalizáveis.
+O IconMyChat busca melhorar a navegação por meio de ícones personalizáveis.
+
+## Estratégia de Desenvolvimento
+
+O projeto segue uma abordagem de desenvolvimento local-first e incremental.
+
+O objetivo inicial é entregar uma extensão funcional para uso pessoal antes de ampliar suas funcionalidades e preparar sua distribuição pública.
 
 ## Funcionalidades Planejadas
 
-- Identificação automática de ícones pelo título da conversa.
-- Catálogo de ícones predefinidos.
+- Identificação automática de ícones pelo título das conversas.
+- Correspondência exata e parcial de títulos.
+- Catálogo híbrido de ícones.
 - Personalização manual de ícones.
-- Suporte a imagens personalizadas.
+- Upload de imagens personalizadas.
+- Recorte e redimensionamento de imagens.
+- Biblioteca pessoal de ícones.
+- Tratamento configurável de emojis.
 - Suporte aos temas claro e escuro.
 - Armazenamento local de preferências.
+- Backup e restauração.
 
 ## Tecnologias
 
-- JavaScript
+- JavaScript (Vanilla JS)
 - HTML
 - CSS
 - Chrome Extensions API
 - Manifest V3
+- DOM API
+- Canvas API
 - Git e GitHub
 
 ## Status do Projeto
 
-Em desenvolvimento — Build in Public.
+Em desenvolvimento — Local First e Build in Public.
 
 ## Autor
 
