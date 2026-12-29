@@ -1,4 +1,3 @@
-
 # IconMyChat
 
 [English](README.md)
@@ -49,3 +48,13 @@ Em desenvolvimento — Local First e Build in Public.
 ## Autor
 
 Diuel Moura
+
+## Licença
+
+Este projeto está licenciado sob a [Licença MIT](LICENSE).
+
+Para informações sobre recursos de terceiros, consulte [Third-Party Notices](THIRD_PARTY_NOTICES.md).
+
+## Aviso
+
+O IconMyChat é um projeto independente e não possui vínculo ou endosso da OpenAI.
